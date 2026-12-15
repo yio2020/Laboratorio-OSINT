@@ -1,5 +1,7 @@
 # Laboratorio-OSINT
 
+[![Tests](https://github.com/yio2020/Laboratorio-OSINT/actions/workflows/tests.yml/badge.svg)](https://github.com/yio2020/Laboratorio-OSINT/actions/workflows/tests.yml)
+
 **Versión:** 0.1.0
 **Estado:** Prototipo funcional en desarrollo
 **Licencia:** MIT
